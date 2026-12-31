@@ -1,17 +1,5 @@
 {
   "urls": [
-    "https://www.talkesport.com/news/gta-6-ads-el-clasico/",
-    "https://www.talkesport.com/news/fortnite/how-to-get-beetlejuice-skin-fortnite/",
-    "https://www.talkesport.com/news/shirrako-gta-6-early-access-nda-rumour/",
-    "https://www.talkesport.com/mobile-gaming/bgmi/cegc-2026-grand-finals-pmgc-2026-date-clash/",
-    "https://www.talkesport.com/news/gaming/xbox-shocktober-sale-2026-90-percent-off/",
-    "https://www.esports.net/news/gaming/team-vitality-derke-departure/",
-    "https://gameriv.com/arc-raiders-devs-reduced-fireflies-and-comets-after-they-made-beginner-raids-too-punishing/",
-    "https://gameriv.com/nearly-6-years-later-cyberpunk-2077-hits-187k-steam-players-after-edgerunners-2/",
-    "https://gameriv.com/ea-plans-heavy-apex-legends-investment-with-new-multiplayer-modes-on-the-way/",
-    "https://gameriv.com/a-knight-of-the-seven-kingdoms-star-peter-claffey-reportedly-joins-x-men-as-beast/",
-    "https://gameriv.com/sonys-playstation-handheld-reportedly-to-get-an-exclusive-custom-amd-rdna-5-chip/",
-    "https://www.nerfplz.com/2026/10/saddest-champion-stories-in-lol-10.html",
     "https://www.gamesindustry.biz/microsoft-extends-consultation-period-for-arkane-lyon-as-it-continues-development-on-marvels-blade",
     "https://www.gamesindustry.biz/shogun-2-complete-edition-was-not-a-creative-assembly-developed-game-says-total-war-vp-after-it-was-pulled-amid-generative-ai-concerns",
     "https://europeangaming.eu/portal/press-releases/2026/10/26/216741/just-slots-blixx-gaming-estonia/",
@@ -7999,20 +7987,21 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GYlhGR253ci1Ga2ZKel9SV1F2ZTgxM2pSSFlqaTdkSEJLLU9rMjAxT09CdDFOSTlmV2NyXzNINGw3clBneWE1czVPb1E2cW1KLXRKUjB5eG0tV1VBVm5hZGlUM1Atd3pkLTVKV2pMa1k?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BNEJ3bmVPdU9lX1RlYjJzMy1wemhDYkZhSTBjaFlFTi00WXBNQWR6dnNvVHdJLThRbTJObkoxWkNzalhMdFNpYTdJWm1TN0t3ZW02cE9uZk8yR05udWVkNF96S1RKVmFG?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zOVVWajRqOWItRVF3T05sZjI5MXZoTDB0Y3hWcHZjVEpvU1p2ZEo4NVR6QkF0R3dnVW1JbHg1azZmbExheGp5UEVEZTBmZkdGZ2FVdUpuMGxnVk5wX2ZsTXQzSlNyazZM?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaDMtVHEyUXNKNkNSUnBPUlJfVFN6alk4eUpISmhPZTJsVkFsdXBlbWN0MjNWVmppTG10RW5KNno1RnJqOXpINDZTb0lZU0IzbFVwZFROVDhEOWlrYUdaOGJnXzltQzFBOERvZXRxd18wNC1naXVfcVJnYjRpMzFERmFVVjBoZlJ2WExiUDJqb0ZVSl9wTUY0?oc=5"
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaDMtVHEyUXNKNkNSUnBPUlJfVFN6alk4eUpISmhPZTJsVkFsdXBlbWN0MjNWVmppTG10RW5KNno1RnJqOXpINDZTb0lZU0IzbFVwZFROVDhEOWlrYUdaOGJnXzltQzFBOERvZXRxd18wNC1naXVfcVJnYjRpMzFERmFVVjBoZlJ2WExiUDJqb0ZVSl9wTUY0?oc=5",
+    "https://estnn.com/games-done-quick-mike-uyama-basement-mega-man/",
+    "https://www.talkesport.com/editorials/state-of-indian-esports-2026/",
+    "https://www.esports.net/news/gaming/faceit-permanently-bans-father-of-auroras-nine-year-old-cs2-prospect-shalun/",
+    "https://gameriv.com/starcraft-2-malware-arcade-map-publishing-disabled/",
+    "https://gameriv.com/any-austin-gta-6-ai-bus-app-backlash/",
+    "https://gameriv.com/twitch-streamers-247-rerun-channel-earnings/",
+    "https://gameriv.com/jeff-kaplan-overwatch-community-villain-blizzard/",
+    "https://esportsadvocate.net/2026/12/nip-group-h1-2026-bitcoin-mining-cost/",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MaDNubC1OQXRvVmJqYlc5dU9fMGhvVjJ5TEI3REFFQkp5bE51NUxJdWpGNkwyQ19EcmtPblMwMFVGZGhXOVlCemp1alB1U1Roc0tqVVJMdVUwYm9RcnJNaw?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GSGlyUmxjMUpoTndfc0tJRkdDQVRFZ1FSb2h2OHNHQkY2WTZ2NHllTTBjSW5kLUM2OE92UTdDRjJIQ1lUamZ3aEVISWo2cGtwV082dU5UVlN4d0RJTVEyaTFEYXNQaHNjM05wc0l4R2xhZXA1NUl5c3M0bkJMak0?oc=5",
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaGd5elBkRTFJdGNZbVEzQWc5bHE0cTBBcjQyUHozZTk2TzRNUGp4cFlfMS1zLWRjcmdHeFpjdUEwUFBpa2p1Qmp2WmtRWm9HamRLbHFwdkdlVFNjY3E2Y0NZUXNfck9GWnlkYzNhZk1ENHdHLXF6bzYxbHRzeWJ3aVVhTXpNSHh0Y3l3c09KeVFoUkZJcDZyQTlqTjFadGhnNF9nNHlnaTZnMlNfdmNpbm5UaFMtU3BLTGhaQ0RET3RuYUNEdjRmSkkzOGdRbmx5aEZmblFOZDRNakhNVGsyS3JNWGlHeFE1a1hDYS0zX0FDZw?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb25fRUpmLVFEaDNaWHFKZHBnMk52VGZELXRJSmtpclNKUFJCSXNoM2djV1dSMUpKNG9rOVVFdzJkeGMtU181aWRRbXA3VVZDMVp1XzhGR2FWbVFNSFJXdDNFaGd0UVVTVFkxTWNwdDVDNjdyYjE3U19pdXYwYUpNeU01UmNZVnpXRDBPc1lrcUFTVTducVZiUng3Tjd0azRHLWVhMDdqVEg5VUZv?oc=5"
   ],
   "title_hashes": [
-    "c5a21635ac7a215a1e05e1fb6cc1620f",
-    "7a834c1c99575ac144f54661a4f4a335",
-    "5c6de371518b76a36c02093110d6634d",
-    "c637372e633d011d5a011b3d3deedf12",
-    "0d9aa6a55ad028d5ec04b5eca83a086c",
-    "932192cdc30377c7ea04451877c73dcd",
-    "c28bf973f2fbad6d22cfc5d22c07706f",
-    "140070fbd81df2afa83e1190ead5acb9",
-    "89f75618c3d09e5b583b30c09e50322c",
-    "f9dfce78c03580780f4a4eb99fb6e6a0",
-    "b9318e951d0d1dc875d228f17620d322",
     "610390729b2b4d7c8fe752e03268c4a5",
     "c15e5273a337ff22e912b0280551b300",
     "2de288a38e7b34a8dbc1271d948f4e1c",
@@ -16001,7 +15990,18 @@
     "63c9b34d1cf79524efca1aaa34dbf351",
     "91053d1c8825e86787c060d408c51d23",
     "6c062866561138cf45d3922ff775959e",
-    "003389aac237b45b7548e289a2865cb6"
+    "003389aac237b45b7548e289a2865cb6",
+    "aed5b01035b0829f224ec2e4601d22ee",
+    "8c86d9791562e5cfb430a6c735be5576",
+    "9f8dbda83c97bcc3d599d872ab58c8e5",
+    "578faea290e1585cc7444a71a6559e40",
+    "2c656a79b3468a2b4e16bec8f2a5d165",
+    "022644a9ded4da4b68d03ff9360c1283",
+    "a26a32bb7f0518d17d24650ca53854b0",
+    "abc9db0ff6971cdbd3a6620d1b39d5e7",
+    "0dca66af358227489b83e61f4a98e2b5",
+    "72227d79f87454d29cf1804d88b73dd2",
+    "aff04089cd289d74defc0b7a37498711"
   ],
   "liquipedia": {
     "counterstrike:Astralis": {
@@ -16096,9 +16096,10 @@
         "3406277",
         "3453173",
         "3453991",
-        "3454263"
+        "3454263",
+        "3485830"
       ],
-      "size": 54468
+      "size": 54792
     },
     "counterstrike:M0NESY": {
       "revids": [
@@ -17280,9 +17281,10 @@
     "overwatch:T1": {
       "revids": [
         "1141842",
-        "1154446"
+        "1154446",
+        "1161790"
       ],
-      "size": 9157
+      "size": 9360
     },
     "overwatch:Team Falcons": {
       "revids": [
